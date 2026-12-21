@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xml-to-json"
+version = "1.0.0"
+description = "Zero-dependency XML to JSON converter (and reverse): attributes, children, text, namespaces, CLI (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+xml-to-json = "xml_to_json.xml_to_json:main"
